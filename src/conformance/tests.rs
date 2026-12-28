@@ -331,36 +331,21 @@ fn workspace_reuse_cannot_carry_conformance_policy_or_effects_into_production() 
 fn complete_compiler_artifacts_have_identical_plans_under_both_paths() {
     checked(|| {
         let fixtures = [
-            include_bytes!(
-                "../../../program-executor/fixtures/scalar-flow/bounds_once.nil"
-            )
-            .as_slice(),
-            include_bytes!(
-                "../../../program-executor/fixtures/scalar-flow/break_continue.nil"
-            )
-            .as_slice(),
-            include_bytes!("../../../program-executor/fixtures/scalar-flow/fuel.nil")
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/bounds_once.nil")
                 .as_slice(),
-            include_bytes!(
-                "../../../program-executor/fixtures/scalar-flow/nested_ranges.nil"
-            )
-            .as_slice(),
-            include_bytes!(
-                "../../../program-executor/fixtures/scalar-flow/range_widths.nil"
-            )
-            .as_slice(),
-            include_bytes!(
-                "../../../program-executor/fixtures/scalar-flow/scratch_joins.nil"
-            )
-            .as_slice(),
-            include_bytes!(
-                "../../../program-executor/fixtures/scalar-flow/short_circuit.nil"
-            )
-            .as_slice(),
-            include_bytes!(
-                "../../../program-executor/fixtures/scalar-flow/zero_ranges.nil"
-            )
-            .as_slice(),
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/break_continue.nil")
+                .as_slice(),
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/fuel.nil").as_slice(),
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/nested_ranges.nil")
+                .as_slice(),
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/range_widths.nil")
+                .as_slice(),
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/scratch_joins.nil")
+                .as_slice(),
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/short_circuit.nil")
+                .as_slice(),
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/zero_ranges.nil")
+                .as_slice(),
         ];
         for source in fixtures {
             let mut workspace = validation_workspace::new();
