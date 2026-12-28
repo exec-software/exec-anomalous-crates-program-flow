@@ -332,33 +332,33 @@ fn complete_compiler_artifacts_have_identical_plans_under_both_paths() {
     checked(|| {
         let fixtures = [
             include_bytes!(
-                "../../../anomalous-program-executor/fixtures/scalar-flow/bounds_once.nil"
+                "../../../program-executor/fixtures/scalar-flow/bounds_once.nil"
             )
             .as_slice(),
             include_bytes!(
-                "../../../anomalous-program-executor/fixtures/scalar-flow/break_continue.nil"
+                "../../../program-executor/fixtures/scalar-flow/break_continue.nil"
             )
             .as_slice(),
-            include_bytes!("../../../anomalous-program-executor/fixtures/scalar-flow/fuel.nil")
+            include_bytes!("../../../program-executor/fixtures/scalar-flow/fuel.nil")
                 .as_slice(),
             include_bytes!(
-                "../../../anomalous-program-executor/fixtures/scalar-flow/nested_ranges.nil"
+                "../../../program-executor/fixtures/scalar-flow/nested_ranges.nil"
             )
             .as_slice(),
             include_bytes!(
-                "../../../anomalous-program-executor/fixtures/scalar-flow/range_widths.nil"
+                "../../../program-executor/fixtures/scalar-flow/range_widths.nil"
             )
             .as_slice(),
             include_bytes!(
-                "../../../anomalous-program-executor/fixtures/scalar-flow/scratch_joins.nil"
+                "../../../program-executor/fixtures/scalar-flow/scratch_joins.nil"
             )
             .as_slice(),
             include_bytes!(
-                "../../../anomalous-program-executor/fixtures/scalar-flow/short_circuit.nil"
+                "../../../program-executor/fixtures/scalar-flow/short_circuit.nil"
             )
             .as_slice(),
             include_bytes!(
-                "../../../anomalous-program-executor/fixtures/scalar-flow/zero_ranges.nil"
+                "../../../program-executor/fixtures/scalar-flow/zero_ranges.nil"
             )
             .as_slice(),
         ];

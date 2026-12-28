@@ -44,12 +44,12 @@ fn validate(source: &str) -> Result<(), error> {
 fn complete_compiler_outputs_admit_without_rewriting() {
     checked(|| {
         let fixtures = [
-            include_str!("../../anomalous-program-executor/fixtures/flow/branches.nil"),
-            include_str!("../../anomalous-program-executor/fixtures/flow/calls.nil"),
-            include_str!("../../anomalous-program-executor/fixtures/flow/early_returns.nil"),
-            include_str!("../../anomalous-program-executor/fixtures/flow/recursion.nil"),
-            include_str!("../../anomalous-program-executor/fixtures/flow/text_void.nil"),
-            include_str!("../../anomalous-program-executor/fixtures/flow/while.nil"),
+            include_str!("../../program-executor/fixtures/flow/branches.nil"),
+            include_str!("../../program-executor/fixtures/flow/calls.nil"),
+            include_str!("../../program-executor/fixtures/flow/early_returns.nil"),
+            include_str!("../../program-executor/fixtures/flow/recursion.nil"),
+            include_str!("../../program-executor/fixtures/flow/text_void.nil"),
+            include_str!("../../program-executor/fixtures/flow/while.nil"),
         ];
         for source in fixtures {
             let image = package(source);
